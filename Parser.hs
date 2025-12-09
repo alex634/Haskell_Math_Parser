@@ -39,3 +39,30 @@ data DigitsPrime
     | DigitsPrime_OPII
 
 data Digit = Digits Char
+
+parse :: String -> Maybe AddSubExpr
+parse input = addSubExpr
+
+addSubExpr :: String -> Maybe AddSubExpr
+
+addSubExprPrime :: String -> Maybe AddSubExprPrime
+
+multDivExpr :: String -> Maybe MultDivExpr
+
+modExpr :: String -> Maybe ModExpr
+
+modExprPrime :: String -> Maybe ModExprPrime
+
+number :: String -> Maybe Number
+
+negativeNumber :: String -> Maybe NegativeNumber
+
+positiveNumber :: String -> Maybe PositiveNumber
+
+positiveNumberPrime :: String -> Maybe PositiveNumberPrime
+
+digits :: String -> Maybe Digits
+
+digitsPrime :: String -> Maybe DigitsPrime
+
+digit :: String -> Maybe Digit
